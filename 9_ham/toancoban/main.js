@@ -20,3 +20,9 @@ console.log(pi.toFixed(2));
 
 let min = -1, Max = 1;
 console.log(Math.min(min, Max), Math.max(min, Max)); // -1 1
+
+let random = Math.random();
+// random() chỉ chạy từ [0; 1)
+console.log(random);
+// muốn chạy đến bao nhiêu * đến bấy nhiêu.
+// muốn bắt đầu từ bao nhiêu + với bấy nhiêu

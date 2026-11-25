@@ -2,7 +2,11 @@
 // alert("xin chao");
 
 // thong bao cho phep nhap lieu
-// prompt("ten cua ban:");
+/* prompt("ten cua ban:");
+mặc định là str
+nếu bấm cancel => null (dạng object)
+nếu bấm ok => null (dạng string)
+*/
 
 // khai bao bien
 var bienVar = 1;

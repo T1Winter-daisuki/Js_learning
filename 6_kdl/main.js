@@ -37,3 +37,11 @@ trong đó object là x1x2x3...x29000, còn null là 32bit 0.
 Typeof kiểm tra 3 bit cuối, ở điểm này object và null đều giống nhau.
 Họ không sửa lỗi này vì nó sẽ phá vỡ các chương trình cũ => giu nguyen in ra object.
 */
+
+/*
+truthy và falsy
+VD: if(var), while(1)...
+được chuyển sang boolean để check đk như true false.
+8 falsy: +-0, 0n, null, NaN, undefined, false, ""
+("" là falsy, " " hoặc "  "... truthy)
+*/

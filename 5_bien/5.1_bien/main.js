@@ -24,5 +24,10 @@ bienLet = 10;
 console.log(bienVar);
 console.log(bienLet);
 
-bienConst = 20; // tai day se bi loi
+//bienConst = 20; // tai day se bi loi
 console.log(bienConst);
+
+// scope của biến
+// global: toàn cục, mọi nơi
+// function: phạm vi trong hàm
+// block: phim vi trong khối { }

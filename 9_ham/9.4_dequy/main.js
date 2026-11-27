@@ -8,6 +8,6 @@ function giaiThua(a) {
 
 let fibo = (f) => {
     if (f <= 2) return 1; 
-    return fibo(f-1) + fibo(f-2)
+    return fibo(f-1) + fibo(f-2);
 }
 console.log(fibo(18));

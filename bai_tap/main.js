@@ -70,34 +70,104 @@
 // console.log(res1, res2, res3, res4);
 
 // 25
-function validPass (a) {
-    let lower = a.toLowerCase();
-    let UPPER = a.toUpperCase();
-    let res1 = 0, res2 = 0, res3 = 0;
-    for (let i = 0; i < a.length; ++i) {
-        if (0 <= a[i] && a[i] <= 9) ++res3;
-        if (lower[i] !== UPPER[i]) {
-            if (lower[i] === a[i]) ++res1;
-            if (UPPER[i] === a[i]) ++res2;
-        }
-    }
-    return (res1 === 0 || res2 === 0 || res3 === 0);
-}
+// function validPass (a) {
+//     let lower = a.toLowerCase();
+//     let UPPER = a.toUpperCase();
+//     let res1 = 0, res2 = 0, res3 = 0;
+//     for (let i = 0; i < a.length; ++i) {
+//         if (0 <= a[i] && a[i] <= 9) ++res3;
+//         if (lower[i] !== UPPER[i]) {
+//             if (lower[i] === a[i]) ++res1;
+//             if (UPPER[i] === a[i]) ++res2;
+//         }
+//     }
+//     return (res1 === 0 || res2 === 0 || res3 === 0);
+// }
 
-let check = 5;
-let new_p;
-while(true) {
-    new_p = prompt("new");
-    while (new_p.length < 6 || validPass(new_p)) new_p = prompt("Again ");
-    let keep = prompt(`Nữa k? (0 để thoát, tùy chọn để tiếp)`);
-    if (keep == 0) break;
-}
+// let check = 5;
+// let new_p;
+// while(true) {
+//     new_p = prompt("new");
+//     while (new_p.length < 6 || validPass(new_p)) new_p = prompt("Again ");
+//     let keep = prompt(`Nữa k? (0 để thoát, tùy chọn để tiếp)`);
+//     if (keep == 0) break;
+// }
 
-while(check-- > 0){
-    let pass = prompt("case:");
-    if (pass !== new_p) continue;
-    else {
-        console.log(`HNY`);
-        break;
-    }
-}
+// while(check-- > 0){
+//     let pass = prompt("case:");
+//     if (pass !== new_p) continue;
+//     else {
+//         console.log(`HNY`);
+//         break;
+//     }
+// }
+
+// 29
+// const year = prompt("year");
+// const thisYear = new Date();
+// if (!Number.isInteger(Number(year))) {
+//     alert("Nah");
+// }
+// else alert(`I'm ${thisYear.getFullYear() - Number(year)} years old`);
+
+// 30
+// const time = Number(prompt("Time"));
+// alert(`${time} mins left`); 
+// let sec = time*60;
+// let countdown = setInterval(() => {
+//     let min = Math.floor(sec/60);
+//     let secL = sec%60;
+//     if (min < 10) min = "0" + min;
+//     if (secL < 10) secL = "0" + secL;
+//     console.log(`${min}:${secL}`);
+//     if (sec <= 0) {
+//         alert("Timeout");
+//         clearInterval(countdown);
+//     }
+//     else
+//         sec--;
+// }, 1000);
+
+// 31
+// const today = new Date();
+// const dayoff = new Date();
+// dayoff.setDate(30);
+// dayoff.setMonth(9);
+// dayoff.setFullYear(2026);
+// const timeOff = today.getTime() - dayoff.getTime();
+// let timeSince = () => {
+//     const sec = Math.floor(timeOff / 1000);
+//     const min = Math.floor(sec / 60);
+//     const hour = Math.floor(min / 60);
+//     const day = Math.floor(hour / 24);
+//     const month = Math.floor(day / 30);
+//     const year = Math.floor(day / 365);
+//     if (year < 1) {
+//         if (month < 1) {
+//             if (day < 1) {
+//                 if (hour < 1) {
+//                     if (min < 1)
+//                         sec < 2 ? console.log(`Offline ${sec} sec ago`) 
+//                         : console.log(`Offline ${sec} secs ago`);
+//                     else
+//                         min < 2 ? console.log(`Offline ${min} min ago`) 
+//                         : console.log(`Offline ${min} mins ago`);
+//                 }
+//                 else
+//                     hour < 2 ? console.log(`Offline ${hour} hour ago`) 
+//                         : console.log(`Offline ${hour} hours ago`);
+//             }
+//             else
+//                 day < 2 ? console.log(`Offline ${day} day ago`) 
+//                         : console.log(`Offline ${day} days ago`);
+//         }
+//         else
+//             month < 2 ? console.log(`Offline ${month} month ago`) 
+//                         : console.log(`Offline ${month} months ago`);
+//     }
+//     else {
+//         if (year > 1) console.log(`Offline ${year} years ago`);
+//         else console.log(`Offline ${year} year ago`);
+//     }
+// }
+// timeSince();

@@ -54,3 +54,16 @@ với các thuộc tính được sinh ra mới từ phương thức mà chưa c
 thuộc tính đó ra để không bị lỗi
 */
 console.log(student.avgScore());
+
+// cud thuộc tính
+// c
+student.github = "T1Winter-daisuki"; // c1
+student["youtube"] = "Mốc Channel"; // c2
+console.log(student); // lúc này sẽ có thêm github và ytb trong student
+
+// d
+delete student.github;
+console.log(student); // lúc này github đã bị xóa khỏi student
+
+// u
+// như gán giá trị cho biến thông thường.

@@ -171,3 +171,43 @@
 //     }
 // }
 // timeSince();
+
+// 32
+// while(true) {
+//     let n = Number(prompt('Nhập n'));
+//     while (n <= 0 || !Number.isInteger(n)) {
+//         n = Number(prompt('Nhập lại n'));
+//     }
+//     let arr = new Array(Number(n));
+//     for (let i = 0; i < arr.length; ++i) {
+//         arr[i] = Number(prompt(`Nhập phần tử nguyên tại vị trí ${i}`));
+//     }
+//     console.log(arr);
+//     break;
+// }
+
+// 33
+while(true) {
+    let n = Number(prompt('Nhập n'));
+    while (n <= 0 || !Number.isInteger(n)) {
+        n = Number(prompt('Nhập lại n'));
+    }
+    let arr = new Array(Number(n));
+    for (let i = 0; i < arr.length; ++i) {
+        arr[i] = Number(prompt(`Nhập phần tử nguyên tại vị trí ${i}`));
+    }
+    let t = Number(prompt('Nhập t'));
+    console.log(arr);
+    console.log(arr.reverse());
+    console.log(arr.sort((a, b) => a-b));
+    console.log(arr.reduce(
+        (acc, curV) => acc + curV
+    ));
+    for (let i of arr) {
+        if (i === t) {
+            console.log(arr.indexOf(i));
+            break;
+        }
+    }
+    break;
+}

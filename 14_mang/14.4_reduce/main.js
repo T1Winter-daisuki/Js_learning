@@ -12,7 +12,7 @@ let sum = arr.reduce(
     (accumulator, currentValue, currentIndex, array) => {
         return accumulator + currentValue;
     },
-    0 // tùy chọn, không có cũng ksao
+    0 // tùy chọn, không có sẽ mặc định lấy giá trị đàu tiên
 );
 console.log(sum); // 121
 
